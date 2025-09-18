@@ -1,0 +1,6 @@
+train: D:\fire_smoke_detector\datasets\fire_smoke\images\train\images
+val: D:\fire_smoke_detector\datasets\fire_smoke\images\val\images
+test: D:\fire_smoke_detector\datasets\fire_smoke\images\test\images
+
+nc: 2
+names: ['fire','smoke']
